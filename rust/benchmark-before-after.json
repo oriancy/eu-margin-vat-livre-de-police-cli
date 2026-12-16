@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-16T15:49:21.747Z",
+  "parity": "6/6 exact (incl. 500-entry SHA-256 chain)",
+  "binarySizeMb": 0.5,
+  "vatCli": {
+    "node": {
+      "p50Ms": 33.25,
+      "peakRssMb": 41.47
+    },
+    "rust": {
+      "p50Ms": 3.78,
+      "peakRssMb": 1.86
+    },
+    "speedupX": 8.8,
+    "rssReductionPct": 95.5
+  },
+  "policeBookVerify500": {
+    "node": {
+      "p50Ms": 36.07,
+      "peakRssMb": 44
+    },
+    "rust": {
+      "p50Ms": 5.35,
+      "peakRssMb": 2.58
+    },
+    "speedupX": 6.74,
+    "rssReductionPct": 94.1
+  }
+}

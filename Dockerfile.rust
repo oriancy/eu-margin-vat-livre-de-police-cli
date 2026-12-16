@@ -1,0 +1,11 @@
+FROM rust:1-alpine AS builder
+RUN apk add --no-cache musl-dev
+WORKDIR /src
+COPY rust/margin-vat-rs/Cargo.toml rust/margin-vat-rs/Cargo.lock* ./
+COPY rust/margin-vat-rs/src ./src
+RUN cargo build --release
+
+FROM scratch
+COPY --from=builder /src/target/release/margin-vat-cli /margin-vat-cli
+USER 65532:65532
+ENTRYPOINT ["/margin-vat-cli"]
