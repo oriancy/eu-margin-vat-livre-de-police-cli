@@ -1,0 +1,31 @@
+{
+  "name": "@oriancy/eu-margin-vat-livre-de-police-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library for EU/UK VAT Margin Scheme (FR Art. 297 A, DE §25a UStG, UK HMRC), SHA-256 Livre de Police verification, consignment splits & Buy-Sell-Trade Store Credit math.",
+  "type": "module",
+  "bin": {
+    "margin-vat-cli": "./bin/cli.mjs"
+  },
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "vat-margin-scheme",
+    "consignment",
+    "livre-de-police",
+    "shopify-pos",
+    "resale",
+    "secondhand",
+    "differenzbesteuerung",
+    "hmrc",
+    "art-297-a",
+    "sha256"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oriancy/eu-margin-vat-livre-de-police-cli.git"
+  },
+  "homepage": "https://consign.oriancy.com/margin-vat-calculator"
+}

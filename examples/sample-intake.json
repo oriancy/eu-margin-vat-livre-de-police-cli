@@ -1,0 +1,18 @@
+[
+  {
+    "intakeDate": "2026-12-01",
+    "itemDescription": "Vintage Leather Tote Bag",
+    "serialOrSku": "BAG-001",
+    "intakeMode": "consignment",
+    "intakePrice": 270.0,
+    "sellerRef": "CON-001"
+  },
+  {
+    "intakeDate": "2026-12-03",
+    "itemDescription": "Archive Wool Trench Coat",
+    "serialOrSku": "JKT-002",
+    "intakeMode": "buyout",
+    "intakePrice": 320.0,
+    "sellerRef": "CON-002"
+  }
+]
